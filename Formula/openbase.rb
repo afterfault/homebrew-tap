@@ -8,28 +8,28 @@
 class Openbase < Formula
   desc "Self-hosted, Browserbase-compatible browser infrastructure for AI agents"
   homepage "https://github.com/afterfault/openbase"
-  version "0.3.7"
+  version "0.3.8"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/afterfault/openbase/releases/download/v0.3.7/openbase_darwin_arm64.tar.gz"
-      sha256 "9c70016b5c6b65c944a9150755d19863cab56b50c86b20448d42db7662637dd8"
+      url "https://github.com/afterfault/openbase/releases/download/v0.3.8/openbase_darwin_arm64.tar.gz"
+      sha256 "32c4e0e8d89cd8251e053b3afb09d81b3731d19d066b3b3f4116c28b6c36fecf"
     end
     on_intel do
-      url "https://github.com/afterfault/openbase/releases/download/v0.3.7/openbase_darwin_amd64.tar.gz"
-      sha256 "c044a8fbac5e622e33a35dd7d0a891bceb77453a1148de74c540f0e1d6598847"
+      url "https://github.com/afterfault/openbase/releases/download/v0.3.8/openbase_darwin_amd64.tar.gz"
+      sha256 "f026dbb205466914bd2fe72162c188c5b3b56e7af67fa3f128b3b4f494b79125"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/afterfault/openbase/releases/download/v0.3.7/openbase_linux_arm64.tar.gz"
-      sha256 "cae82492751b092ebb4105d88b2fecc8e9a350924a94361cdbe47a85e9fb190e"
+      url "https://github.com/afterfault/openbase/releases/download/v0.3.8/openbase_linux_arm64.tar.gz"
+      sha256 "4e9acd8df34ae959e6e1fdc7c7f00ae0af0a0584f9c02b243628f12108babb7e"
     end
     on_intel do
-      url "https://github.com/afterfault/openbase/releases/download/v0.3.7/openbase_linux_amd64.tar.gz"
-      sha256 "8e6f633e7c18bb5b31b9dfaa78a55b5c0ec44e1e5089b6119eae9447aaf4b7a4"
+      url "https://github.com/afterfault/openbase/releases/download/v0.3.8/openbase_linux_amd64.tar.gz"
+      sha256 "1446eea359195a9823c27a2dddccd0f5318faba0d31502c5470f393732ad0579"
     end
   end
 
